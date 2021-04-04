@@ -46,7 +46,38 @@
 ```
 ## 段落 paragraphs
 
-### 空格、水平線
+### 空格、水平線、換行
+
 ```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>
+This paragraph
+contains a lot of lines
+in the source code,
+but the browser 
+ignores it.
+</p>
+<hr/>
+<p>
+This paragraph
+contains  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  a lot of spaces
+in the source     code,
+but the  browser 
+ignores it.
+</p>
+<hr/>
+<p>
+The number of lines in a paragraph depends on the size of the browser window.<br>If you resize the browser window, the number of lines in this paragraph will change.
+</p>
+
+</body>
+</html>
+
+```
+
+
 
 
