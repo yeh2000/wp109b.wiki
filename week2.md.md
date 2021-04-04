@@ -30,7 +30,7 @@
 </body>
 </html>
 ```
-## Bigger Headings
+## 字體放大Bigger Headings
 
 ```html
 <!DOCTYPE html>
