@@ -1,6 +1,6 @@
 # 第二週筆記
 
-## 圖片
+## 圖片 The alt Attribute
 
 ```html
 <!DOCTYPE html>
@@ -15,7 +15,7 @@
 </html>
 ```
 
-## 文字顏色
+## 文字顏色 The style Attribute
 
 ```html
 <!DOCTYPE html>
