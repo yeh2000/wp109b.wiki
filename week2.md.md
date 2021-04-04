@@ -46,7 +46,7 @@
 ```
 ## 段落 paragraphs
 
-  ### 空格、水平線、換行
+### 空格、水平線、換行
 
 ```html
 <!DOCTYPE html>
@@ -79,5 +79,28 @@ The number of lines in a paragraph depends on the size of the browser window.<br
 ```
 
 
+### 詩句
 
+```html
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>The pre tag preserves both spaces and line breaks:</p>
+
+<pre>
+   My Bonnie lies over the ocean.
+
+   My Bonnie lies over the sea.
+
+   My Bonnie lies over the ocean.
+   
+   Oh, bring back my Bonnie to me.
+</pre>
+
+</body>
+</html>
+
+```
 
